@@ -1,0 +1,52 @@
+[
+  {
+    "name": "python",
+    "label": "Python",
+    "url": "https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"
+  },
+  {
+    "name": "rust",
+    "label": "Rust",
+    "url": "https://img.shields.io/badge/Rust-CE412B?style=flat-square&logo=rust&logoColor=white"
+  },
+  {
+    "name": "sqlite",
+    "label": "SQLite",
+    "url": "https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"
+  },
+  {
+    "name": "modelcontextprotocol",
+    "label": "MCP",
+    "url": "https://img.shields.io/badge/MCP-6D28D9?style=flat-square&logo=modelcontextprotocol&logoColor=white"
+  },
+  {
+    "name": "pytorch",
+    "label": "PyTorch",
+    "url": "https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"
+  },
+  {
+    "name": "huggingface",
+    "label": "Hugging Face",
+    "url": "https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"
+  },
+  {
+    "name": "onnx",
+    "label": "ONNX Runtime",
+    "url": "https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white"
+  },
+  {
+    "name": "typescript",
+    "label": "TypeScript",
+    "url": "https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"
+  },
+  {
+    "name": "react",
+    "label": "React",
+    "url": "https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"
+  },
+  {
+    "name": "postgresql",
+    "label": "PostgreSQL",
+    "url": "https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"
+  }
+]

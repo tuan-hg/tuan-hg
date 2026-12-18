@@ -17,4 +17,8 @@ I build AI software that I would actually use every day, taking ideas from scrat
 
 ## How I work
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/layers-dark.svg"><img src="assets/icons/layers-light.svg" height="20" align="top" alt=""></picture>&nbsp; **Every layer** — UI/UX, backend systems, retrieval, and model training; I pick up whatever the work demands.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/multiplier-dark.svg"><img src="assets/icons/multiplier-light.svg" height="20" align="top" alt=""></picture>&nbsp; **AI as a multiplier** — AI workflows let me build and own whole systems solo, and test ideas fast.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/judgment-dark.svg"><img src="assets/icons/judgment-light.svg" height="20" align="top" alt=""></picture>&nbsp; **Product judgment first** — fast tests sharpen it, and it shapes the architecture down to the small details.
+![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/layers-light.svg)  **I work across layers.** From interface design to backend systems, search, and model training.
+![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/multiplier-light.svg)  **I build with coding agents.** I use them to explore ideas faster and test what I ship.
+![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/judgment-light.svg)  **I start with what gets in the way.** I try the smallest fix first and let the results guide what I refine next.
+
+Currently building and benchmarking [Daecore](https://github.com/tuan-hg/daecore) - A local agent-operated memory system, shared across AI tools

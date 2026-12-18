@@ -17,8 +17,8 @@ I build AI software that I would actually use every day, taking ideas from scrat
 
 ## How I work
 
-![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/layers-light.svg)  **I work across layers.** From interface design to backend systems, search, and model training.
-![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/multiplier-light.svg)  **I build with coding agents.** I use them to explore ideas faster and test what I ship.
+![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/layers-light.svg)  **I work across layers.** From interface design to backend systems, search, and model training.<br>
+![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/multiplier-light.svg)  **I build with coding agents.** I use them to explore ideas faster and test what I ship.<br>
 ![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/judgment-light.svg)  **I start with what gets in the way.** I try the smallest fix first and let the results guide what I refine next.
 
 Currently building and benchmarking [Daecore](https://github.com/tuan-hg/daecore) - A local agent-operated memory system, shared across AI tools

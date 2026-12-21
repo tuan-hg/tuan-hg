@@ -15,10 +15,17 @@ I build AI software that I would actually use every day, taking ideas from scrat
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/embedder-dark.svg"><img src="assets/icons/embedder-light.svg" height="20" align="top" alt=""></picture>&nbsp; [Embedder](https://huggingface.co/Daecore/embeddinggemma-300m-memory-ft-v2) — fine-tuned to retrieve relevant context.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/reranker-dark.svg"><img src="assets/icons/reranker-light.svg" height="20" align="top" alt=""></picture>&nbsp; [Reranker](https://huggingface.co/Daecore/ettin-150m-memory-reranker-ft-v1) — orders passages after a search.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/classifier-dark.svg"><img src="assets/icons/classifier-light.svg" height="20" align="top" alt=""></picture>&nbsp; [Classifier](https://huggingface.co/Daecore/gliclass-knowledge-classifier-v2) — tags passages with labels such as decisions and procedures.
 
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/desk-setup-still.png">
+  <img src="assets/desk-setup.webp" width="100%" alt="">
+</picture>
+</p>
+
 ## How I work
 
-![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/layers-light.svg)  **I work across layers.** From interface design to backend systems, search, and model training.<br>
-![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/multiplier-light.svg)  **I build with coding agents.** I use them to explore ideas faster and test what I ship.<br>
-![](https://github.com/tuan-hg/tuan-hg/raw/main/assets/icons/judgment-light.svg)  **I start with what gets in the way.** I try the smallest fix first and let the results guide what I refine next.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ideas-dark.svg"><img src="assets/icons/ideas-light.svg" height="20" align="top" alt=""></picture>&nbsp; **I take ideas from nothing to working.** If the next step needs a skill I don't have yet, I learn it and keep going.<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/agents-dark.svg"><img src="assets/icons/agents-light.svg" height="20" align="top" alt=""></picture>&nbsp; **I use AI agents to aim higher.** They let me take on systems that would normally need a team, and I answer for every decision that ships.<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/improve-dark.svg"><img src="assets/icons/improve-light.svg" height="20" align="top" alt=""></picture>&nbsp; **I keep making it better.** I get something working early, measure where it falls short, and let that decide what I build next.
 
-Currently building and benchmarking [Daecore](https://github.com/tuan-hg/daecore) - A local agent-operated memory system, shared across AI tools
+Right now I'm building [Daecore](https://github.com/tuan-hg/daecore), a local memory system that AI agents run themselves and share across tools.

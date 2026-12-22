@@ -5,9 +5,9 @@
 </picture>
 </p>
 
-<p align="center"><b>AI Infra · Applied ML · Agent Tooling</b></p>
+<p align="center"><b>AI Systems · Applied ML · Agent Memory</b></p>
 
-I build AI software that I would actually use every day, taking ideas from scratch to working systems. Most of my focus is on what makes agents dependable in real work, which usually comes down to better context and honest measurement.
+I'm building toward AI agents you can trust with real work. That takes better context and honest measurement, so that's where I spend my time. Always learning, never quite done...
 
 <p><picture><img src="assets/badges/python.svg" alt="Python"></picture> <picture><img src="assets/badges/rust.svg" alt="Rust"></picture> <picture><img src="assets/badges/sqlite.svg" alt="SQLite"></picture> <picture><img src="assets/badges/modelcontextprotocol.svg" alt="MCP"></picture> <picture><img src="assets/badges/pytorch.svg" alt="PyTorch"></picture> <picture><img src="assets/badges/huggingface.svg" alt="Hugging Face"></picture> <picture><img src="assets/badges/onnx.svg" alt="ONNX Runtime"></picture> <picture><img src="assets/badges/typescript.svg" alt="TypeScript"></picture> <picture><img src="assets/badges/react.svg" alt="React"></picture> <picture><img src="assets/badges/postgresql.svg" alt="PostgreSQL"></picture></p>
 
